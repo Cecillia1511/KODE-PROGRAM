@@ -7,94 +7,66 @@
       "RelativeMoniker": "D:0:0:{21474B3F-2EF1-42C6-B4E2-B3ACA6ABD67B}|AsistenDosen.MAUI\\AsistenDosen.MAUI.csproj|solutionrelative:asistendosen.maui\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{21474B3F-2EF1-42C6-B4E2-B3ACA6ABD67B}|AsistenDosen.MAUI\\AsistenDosen.MAUI.csproj|c:\\asistendosen\\asistendosen.maui\\viewmodels\\akunasistendosenviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{21474B3F-2EF1-42C6-B4E2-B3ACA6ABD67B}|AsistenDosen.MAUI\\AsistenDosen.MAUI.csproj|solutionrelative:asistendosen.maui\\viewmodels\\akunasistendosenviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{21474B3F-2EF1-42C6-B4E2-B3ACA6ABD67B}|AsistenDosen.MAUI\\AsistenDosen.MAUI.csproj|c:\\asistendosen\\asistendosen.maui\\loginpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{21474B3F-2EF1-42C6-B4E2-B3ACA6ABD67B}|AsistenDosen.MAUI\\AsistenDosen.MAUI.csproj|solutionrelative:asistendosen.maui\\loginpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{40E84EA5-0D5D-4B2A-AB1A-A24BCCC072BB}|LoginApp\\LoginApp.Api.csproj|c:\\asistendosen\\loginapp\\controllers\\asistendosencontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{40E84EA5-0D5D-4B2A-AB1A-A24BCCC072BB}|LoginApp\\LoginApp.Api.csproj|solutionrelative:loginapp\\controllers\\asistendosencontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{21474B3F-2EF1-42C6-B4E2-B3ACA6ABD67B}|AsistenDosen.MAUI\\AsistenDosen.MAUI.csproj|c:\\asistendosen\\asistendosen.maui\\viewskoordinator\\akunasistendosen.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{21474B3F-2EF1-42C6-B4E2-B3ACA6ABD67B}|AsistenDosen.MAUI\\AsistenDosen.MAUI.csproj|solutionrelative:asistendosen.maui\\viewskoordinator\\akunasistendosen.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{40E84EA5-0D5D-4B2A-AB1A-A24BCCC072BB}|LoginApp\\LoginApp.Api.csproj|c:\\asistendosen\\loginapp\\controllers\\pendaftarancontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{40E84EA5-0D5D-4B2A-AB1A-A24BCCC072BB}|LoginApp\\LoginApp.Api.csproj|solutionrelative:loginapp\\controllers\\pendaftarancontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{40E84EA5-0D5D-4B2A-AB1A-A24BCCC072BB}|LoginApp\\LoginApp.Api.csproj|c:\\asistendosen\\loginapp\\controllers\\jadwalcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{40E84EA5-0D5D-4B2A-AB1A-A24BCCC072BB}|LoginApp\\LoginApp.Api.csproj|solutionrelative:loginapp\\controllers\\jadwalcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{40E84EA5-0D5D-4B2A-AB1A-A24BCCC072BB}|LoginApp\\LoginApp.Api.csproj|c:\\asistendosen\\loginapp\\controllers\\userscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{40E84EA5-0D5D-4B2A-AB1A-A24BCCC072BB}|LoginApp\\LoginApp.Api.csproj|solutionrelative:loginapp\\controllers\\userscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{40E84EA5-0D5D-4B2A-AB1A-A24BCCC072BB}|LoginApp\\LoginApp.Api.csproj|c:\\asistendosen\\loginapp\\controllers\\loginresponsemhs.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{40E84EA5-0D5D-4B2A-AB1A-A24BCCC072BB}|LoginApp\\LoginApp.Api.csproj|solutionrelative:loginapp\\controllers\\loginresponsemhs.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{40E84EA5-0D5D-4B2A-AB1A-A24BCCC072BB}|LoginApp\\LoginApp.Api.csproj|c:\\asistendosen\\loginapp\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{40E84EA5-0D5D-4B2A-AB1A-A24BCCC072BB}|LoginApp\\LoginApp.Api.csproj|solutionrelative:loginapp\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{21474B3F-2EF1-42C6-B4E2-B3ACA6ABD67B}|AsistenDosen.MAUI\\AsistenDosen.MAUI.csproj|c:\\asistendosen\\asistendosen.maui\\loginpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{21474B3F-2EF1-42C6-B4E2-B3ACA6ABD67B}|AsistenDosen.MAUI\\AsistenDosen.MAUI.csproj|solutionrelative:asistendosen.maui\\loginpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{21474B3F-2EF1-42C6-B4E2-B3ACA6ABD67B}|AsistenDosen.MAUI\\AsistenDosen.MAUI.csproj|c:\\asistendosen\\asistendosen.maui\\viewsakademik\\matakuliahpraktikum.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
       "RelativeMoniker": "D:0:0:{21474B3F-2EF1-42C6-B4E2-B3ACA6ABD67B}|AsistenDosen.MAUI\\AsistenDosen.MAUI.csproj|solutionrelative:asistendosen.maui\\viewsakademik\\matakuliahpraktikum.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{21474B3F-2EF1-42C6-B4E2-B3ACA6ABD67B}|AsistenDosen.MAUI\\AsistenDosen.MAUI.csproj|c:\\asistendosen\\asistendosen.maui\\viewsmahasiswa\\mahasiswahomepage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{21474B3F-2EF1-42C6-B4E2-B3ACA6ABD67B}|AsistenDosen.MAUI\\AsistenDosen.MAUI.csproj|solutionrelative:asistendosen.maui\\viewsmahasiswa\\mahasiswahomepage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{40E84EA5-0D5D-4B2A-AB1A-A24BCCC072BB}|LoginApp\\LoginApp.Api.csproj|c:\\asistendosen\\loginapp\\models\\asistendosen.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{40E84EA5-0D5D-4B2A-AB1A-A24BCCC072BB}|LoginApp\\LoginApp.Api.csproj|solutionrelative:loginapp\\models\\asistendosen.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{21474B3F-2EF1-42C6-B4E2-B3ACA6ABD67B}|AsistenDosen.MAUI\\AsistenDosen.MAUI.csproj|c:\\asistendosen\\asistendosen.maui\\viewsasistendosen\\rekapitulasi.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{21474B3F-2EF1-42C6-B4E2-B3ACA6ABD67B}|AsistenDosen.MAUI\\AsistenDosen.MAUI.csproj|solutionrelative:asistendosen.maui\\viewsasistendosen\\rekapitulasi.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{21474B3F-2EF1-42C6-B4E2-B3ACA6ABD67B}|AsistenDosen.MAUI\\AsistenDosen.MAUI.csproj|c:\\asistendosen\\asistendosen.maui\\viewskoordinator\\rekapasisten.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{21474B3F-2EF1-42C6-B4E2-B3ACA6ABD67B}|AsistenDosen.MAUI\\AsistenDosen.MAUI.csproj|solutionrelative:asistendosen.maui\\viewskoordinator\\rekapasisten.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{21474B3F-2EF1-42C6-B4E2-B3ACA6ABD67B}|AsistenDosen.MAUI\\AsistenDosen.MAUI.csproj|c:\\asistendosen\\asistendosen.maui\\viewmodels\\loginpageviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{21474B3F-2EF1-42C6-B4E2-B3ACA6ABD67B}|AsistenDosen.MAUI\\AsistenDosen.MAUI.csproj|solutionrelative:asistendosen.maui\\viewmodels\\loginpageviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{21474B3F-2EF1-42C6-B4E2-B3ACA6ABD67B}|AsistenDosen.MAUI\\AsistenDosen.MAUI.csproj|c:\\asistendosen\\asistendosen.maui\\viewskaprodi\\homepagekaprodi.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{21474B3F-2EF1-42C6-B4E2-B3ACA6ABD67B}|AsistenDosen.MAUI\\AsistenDosen.MAUI.csproj|solutionrelative:asistendosen.maui\\viewskaprodi\\homepagekaprodi.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{21474B3F-2EF1-42C6-B4E2-B3ACA6ABD67B}|AsistenDosen.MAUI\\AsistenDosen.MAUI.csproj|c:\\asistendosen\\asistendosen.maui\\viewskaprodi\\homepagekaprodi.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
-      "RelativeMoniker": "D:0:0:{21474B3F-2EF1-42C6-B4E2-B3ACA6ABD67B}|AsistenDosen.MAUI\\AsistenDosen.MAUI.csproj|solutionrelative:asistendosen.maui\\viewskaprodi\\homepagekaprodi.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{21474B3F-2EF1-42C6-B4E2-B3ACA6ABD67B}|AsistenDosen.MAUI\\AsistenDosen.MAUI.csproj|c:\\asistendosen\\asistendosen.maui\\viewskoordinator\\presensiasisten.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{21474B3F-2EF1-42C6-B4E2-B3ACA6ABD67B}|AsistenDosen.MAUI\\AsistenDosen.MAUI.csproj|solutionrelative:asistendosen.maui\\viewskoordinator\\presensiasisten.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{21474B3F-2EF1-42C6-B4E2-B3ACA6ABD67B}|AsistenDosen.MAUI\\AsistenDosen.MAUI.csproj|c:\\asistendosen\\asistendosen.maui\\viewskoordinator\\rekapasisten.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
-      "RelativeMoniker": "D:0:0:{21474B3F-2EF1-42C6-B4E2-B3ACA6ABD67B}|AsistenDosen.MAUI\\AsistenDosen.MAUI.csproj|solutionrelative:asistendosen.maui\\viewskoordinator\\rekapasisten.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{21474B3F-2EF1-42C6-B4E2-B3ACA6ABD67B}|AsistenDosen.MAUI\\AsistenDosen.MAUI.csproj|c:\\asistendosen\\asistendosen.maui\\viewskoordinator\\presensiasisten.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
-      "RelativeMoniker": "D:0:0:{21474B3F-2EF1-42C6-B4E2-B3ACA6ABD67B}|AsistenDosen.MAUI\\AsistenDosen.MAUI.csproj|solutionrelative:asistendosen.maui\\viewskoordinator\\presensiasisten.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{40E84EA5-0D5D-4B2A-AB1A-A24BCCC072BB}|LoginApp\\LoginApp.Api.csproj|c:\\asistendosen\\loginapp\\controllers\\datamastercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{40E84EA5-0D5D-4B2A-AB1A-A24BCCC072BB}|LoginApp\\LoginApp.Api.csproj|solutionrelative:loginapp\\controllers\\datamastercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{40E84EA5-0D5D-4B2A-AB1A-A24BCCC072BB}|LoginApp\\LoginApp.Api.csproj|c:\\asistendosen\\loginapp\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{40E84EA5-0D5D-4B2A-AB1A-A24BCCC072BB}|LoginApp\\LoginApp.Api.csproj|solutionrelative:loginapp\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{40E84EA5-0D5D-4B2A-AB1A-A24BCCC072BB}|LoginApp\\LoginApp.Api.csproj|c:\\asistendosen\\loginapp\\controllers\\asistendosencontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{40E84EA5-0D5D-4B2A-AB1A-A24BCCC072BB}|LoginApp\\LoginApp.Api.csproj|solutionrelative:loginapp\\controllers\\asistendosencontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{40E84EA5-0D5D-4B2A-AB1A-A24BCCC072BB}|LoginApp\\LoginApp.Api.csproj|c:\\asistendosen\\loginapp\\controllers\\userscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{40E84EA5-0D5D-4B2A-AB1A-A24BCCC072BB}|LoginApp\\LoginApp.Api.csproj|solutionrelative:loginapp\\controllers\\userscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{21474B3F-2EF1-42C6-B4E2-B3ACA6ABD67B}|AsistenDosen.MAUI\\AsistenDosen.MAUI.csproj|c:\\asistendosen\\asistendosen.maui\\viewsakademik\\dosen.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{21474B3F-2EF1-42C6-B4E2-B3ACA6ABD67B}|AsistenDosen.MAUI\\AsistenDosen.MAUI.csproj|solutionrelative:asistendosen.maui\\viewsakademik\\dosen.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{21474B3F-2EF1-42C6-B4E2-B3ACA6ABD67B}|AsistenDosen.MAUI\\AsistenDosen.MAUI.csproj|c:\\asistendosen\\asistendosen.maui\\viewsakademik\\dosen.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{21474B3F-2EF1-42C6-B4E2-B3ACA6ABD67B}|AsistenDosen.MAUI\\AsistenDosen.MAUI.csproj|solutionrelative:asistendosen.maui\\viewsakademik\\dosen.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{21474B3F-2EF1-42C6-B4E2-B3ACA6ABD67B}|AsistenDosen.MAUI\\AsistenDosen.MAUI.csproj|c:\\asistendosen\\asistendosen.maui\\viewsakademik\\matakuliahpraktikum.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{21474B3F-2EF1-42C6-B4E2-B3ACA6ABD67B}|AsistenDosen.MAUI\\AsistenDosen.MAUI.csproj|solutionrelative:asistendosen.maui\\viewsakademik\\matakuliahpraktikum.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{21474B3F-2EF1-42C6-B4E2-B3ACA6ABD67B}|AsistenDosen.MAUI\\AsistenDosen.MAUI.csproj|c:\\asistendosen\\asistendosen.maui\\viewsakademik\\homepageakademik.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{21474B3F-2EF1-42C6-B4E2-B3ACA6ABD67B}|AsistenDosen.MAUI\\AsistenDosen.MAUI.csproj|solutionrelative:asistendosen.maui\\viewsakademik\\homepageakademik.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{21474B3F-2EF1-42C6-B4E2-B3ACA6ABD67B}|AsistenDosen.MAUI\\AsistenDosen.MAUI.csproj|c:\\asistendosen\\asistendosen.maui\\appshellakademik.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{21474B3F-2EF1-42C6-B4E2-B3ACA6ABD67B}|AsistenDosen.MAUI\\AsistenDosen.MAUI.csproj|solutionrelative:asistendosen.maui\\appshellakademik.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{21474B3F-2EF1-42C6-B4E2-B3ACA6ABD67B}|AsistenDosen.MAUI\\AsistenDosen.MAUI.csproj|c:\\asistendosen\\asistendosen.maui\\appshellakademik.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{21474B3F-2EF1-42C6-B4E2-B3ACA6ABD67B}|AsistenDosen.MAUI\\AsistenDosen.MAUI.csproj|solutionrelative:asistendosen.maui\\appshellakademik.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{21474B3F-2EF1-42C6-B4E2-B3ACA6ABD67B}|AsistenDosen.MAUI\\AsistenDosen.MAUI.csproj|c:\\asistendosen\\asistendosen.maui\\registermahasiswa.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{21474B3F-2EF1-42C6-B4E2-B3ACA6ABD67B}|AsistenDosen.MAUI\\AsistenDosen.MAUI.csproj|solutionrelative:asistendosen.maui\\registermahasiswa.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{21474B3F-2EF1-42C6-B4E2-B3ACA6ABD67B}|AsistenDosen.MAUI\\AsistenDosen.MAUI.csproj|c:\\asistendosen\\asistendosen.maui\\registermahasiswa.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{21474B3F-2EF1-42C6-B4E2-B3ACA6ABD67B}|AsistenDosen.MAUI\\AsistenDosen.MAUI.csproj|solutionrelative:asistendosen.maui\\registermahasiswa.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
     {
       "Orientation": 0,
-      "VerticalTabListWidth": 259,
+      "VerticalTabListWidth": 271,
       "DocumentGroups": [
         {
           "DockedWidth": 200,
@@ -108,7 +80,7 @@
               "RelativeDocumentMoniker": "AsistenDosen.MAUI\\App.xaml.cs",
               "ToolTip": "C:\\AsistenDosen\\AsistenDosen.MAUI\\App.xaml.cs",
               "RelativeToolTip": "AsistenDosen.MAUI\\App.xaml.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAPAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAnAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-10-01T08:42:57.81Z",
               "IsPinned": true,
@@ -116,27 +88,27 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "AkunAsistenDosenViewModel.cs",
-              "DocumentMoniker": "C:\\AsistenDosen\\AsistenDosen.MAUI\\ViewModels\\AkunAsistenDosenViewModel.cs",
-              "RelativeDocumentMoniker": "AsistenDosen.MAUI\\ViewModels\\AkunAsistenDosenViewModel.cs",
-              "ToolTip": "C:\\AsistenDosen\\AsistenDosen.MAUI\\ViewModels\\AkunAsistenDosenViewModel.cs",
-              "RelativeToolTip": "AsistenDosen.MAUI\\ViewModels\\AkunAsistenDosenViewModel.cs",
-              "ViewState": "AgIAAJMAAAAAAAAAAAAvwKcAAAAwAAAAAAAAAA==",
+              "DocumentIndex": 4,
+              "Title": "DataMasterController.cs",
+              "DocumentMoniker": "C:\\AsistenDosen\\LoginApp\\Controllers\\DataMasterController.cs",
+              "RelativeDocumentMoniker": "LoginApp\\Controllers\\DataMasterController.cs",
+              "ToolTip": "C:\\AsistenDosen\\LoginApp\\Controllers\\DataMasterController.cs",
+              "RelativeToolTip": "LoginApp\\Controllers\\DataMasterController.cs",
+              "ViewState": "AgIAAGUAAAAAAAAAAAD4v8AAAAAaAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-10T01:26:36.57Z"
+              "WhenOpened": "2025-11-30T12:58:00.996Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "AkunAsistenDosen.xaml.cs",
-              "DocumentMoniker": "C:\\AsistenDosen\\AsistenDosen.MAUI\\ViewsKoordinator\\AkunAsistenDosen.xaml.cs",
-              "RelativeDocumentMoniker": "AsistenDosen.MAUI\\ViewsKoordinator\\AkunAsistenDosen.xaml.cs",
-              "ToolTip": "C:\\AsistenDosen\\AsistenDosen.MAUI\\ViewsKoordinator\\AkunAsistenDosen.xaml.cs",
-              "RelativeToolTip": "AsistenDosen.MAUI\\ViewsKoordinator\\AkunAsistenDosen.xaml.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAApAAAAAAAAAA==",
+              "DocumentIndex": 5,
+              "Title": "AsistenDosenController.cs",
+              "DocumentMoniker": "C:\\AsistenDosen\\LoginApp\\Controllers\\AsistenDosenController.cs",
+              "RelativeDocumentMoniker": "LoginApp\\Controllers\\AsistenDosenController.cs",
+              "ToolTip": "C:\\AsistenDosen\\LoginApp\\Controllers\\AsistenDosenController.cs",
+              "RelativeToolTip": "LoginApp\\Controllers\\AsistenDosenController.cs",
+              "ViewState": "AgIAAH8CAAAAAAAAAAAYwAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-10T01:26:30.62Z"
+              "WhenOpened": "2025-11-30T12:57:45.745Z"
             },
             {
               "$type": "Document",
@@ -146,225 +118,142 @@
               "RelativeDocumentMoniker": "LoginApp\\Controllers\\UsersController.cs",
               "ToolTip": "C:\\AsistenDosen\\LoginApp\\Controllers\\UsersController.cs",
               "RelativeToolTip": "LoginApp\\Controllers\\UsersController.cs",
-              "ViewState": "AgIAALgAAAAAAAAAAAAcwGEBAAAJAAAAAAAAAA==",
+              "ViewState": "AgIAAMABAAAAAAAAAAAYwAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-10T01:25:05.014Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 7,
-              "Title": "LoginResponseMHS.cs",
-              "DocumentMoniker": "C:\\AsistenDosen\\LoginApp\\Controllers\\LoginResponseMHS.cs",
-              "RelativeDocumentMoniker": "LoginApp\\Controllers\\LoginResponseMHS.cs",
-              "ToolTip": "C:\\AsistenDosen\\LoginApp\\Controllers\\LoginResponseMHS.cs",
-              "RelativeToolTip": "LoginApp\\Controllers\\LoginResponseMHS.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-10T01:24:54.603Z"
+              "WhenOpened": "2025-11-30T12:57:35.202Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 8,
-              "Title": "AuthController.cs",
-              "DocumentMoniker": "C:\\AsistenDosen\\LoginApp\\Controllers\\AuthController.cs",
-              "RelativeDocumentMoniker": "LoginApp\\Controllers\\AuthController.cs",
-              "ToolTip": "C:\\AsistenDosen\\LoginApp\\Controllers\\AuthController.cs",
-              "RelativeToolTip": "LoginApp\\Controllers\\AuthController.cs",
-              "ViewState": "AgIAAA4AAAAAAAAAAAAQwAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-10T01:24:39.958Z"
+              "Title": "Dosen.xaml",
+              "DocumentMoniker": "C:\\AsistenDosen\\AsistenDosen.MAUI\\ViewsAkademik\\Dosen.xaml",
+              "RelativeDocumentMoniker": "AsistenDosen.MAUI\\ViewsAkademik\\Dosen.xaml",
+              "ToolTip": "C:\\AsistenDosen\\AsistenDosen.MAUI\\ViewsAkademik\\Dosen.xaml",
+              "RelativeToolTip": "AsistenDosen.MAUI\\ViewsAkademik\\Dosen.xaml",
+              "ViewState": "AgIAAD4AAAAAAAAAAAAkwEkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-11-30T02:57:20.933Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 9,
+              "DocumentIndex": 7,
+              "Title": "Dosen.xaml.cs",
+              "DocumentMoniker": "C:\\AsistenDosen\\AsistenDosen.MAUI\\ViewsAkademik\\Dosen.xaml.cs",
+              "RelativeDocumentMoniker": "AsistenDosen.MAUI\\ViewsAkademik\\Dosen.xaml.cs",
+              "ToolTip": "C:\\AsistenDosen\\AsistenDosen.MAUI\\ViewsAkademik\\Dosen.xaml.cs",
+              "RelativeToolTip": "AsistenDosen.MAUI\\ViewsAkademik\\Dosen.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAKkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-30T02:57:58.532Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
               "Title": "MataKuliahPraktikum.xaml",
               "DocumentMoniker": "C:\\AsistenDosen\\AsistenDosen.MAUI\\ViewsAkademik\\MataKuliahPraktikum.xaml",
               "RelativeDocumentMoniker": "AsistenDosen.MAUI\\ViewsAkademik\\MataKuliahPraktikum.xaml",
               "ToolTip": "C:\\AsistenDosen\\AsistenDosen.MAUI\\ViewsAkademik\\MataKuliahPraktikum.xaml",
               "RelativeToolTip": "AsistenDosen.MAUI\\ViewsAkademik\\MataKuliahPraktikum.xaml",
-              "ViewState": "AgIAACEAAAAAAAAAAAAAAC4AAAApAAAAAAAAAA==",
+              "ViewState": "AgIAAEoAAAAAAAAAAAAAAFkAAAAqAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2025-11-10T01:11:42.362Z"
+              "WhenOpened": "2025-11-30T02:49:05.812Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "MataKuliahPraktikum.xaml.cs",
+              "DocumentMoniker": "C:\\AsistenDosen\\AsistenDosen.MAUI\\ViewsAkademik\\MataKuliahPraktikum.xaml.cs",
+              "RelativeDocumentMoniker": "AsistenDosen.MAUI\\ViewsAkademik\\MataKuliahPraktikum.xaml.cs",
+              "ToolTip": "C:\\AsistenDosen\\AsistenDosen.MAUI\\ViewsAkademik\\MataKuliahPraktikum.xaml.cs",
+              "RelativeToolTip": "AsistenDosen.MAUI\\ViewsAkademik\\MataKuliahPraktikum.xaml.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAAiwCkAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-30T02:49:46.889Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 10,
-              "Title": "MahasiswaHomePage.xaml.cs",
-              "DocumentMoniker": "C:\\AsistenDosen\\AsistenDosen.MAUI\\ViewsMahasiswa\\MahasiswaHomePage.xaml.cs",
-              "RelativeDocumentMoniker": "AsistenDosen.MAUI\\ViewsMahasiswa\\MahasiswaHomePage.xaml.cs",
-              "ToolTip": "C:\\AsistenDosen\\AsistenDosen.MAUI\\ViewsMahasiswa\\MahasiswaHomePage.xaml.cs",
-              "RelativeToolTip": "AsistenDosen.MAUI\\ViewsMahasiswa\\MahasiswaHomePage.xaml.cs",
-              "ViewState": "AgIAADIAAAAAAAAAAAAIwDoBAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-08T02:17:05.207Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 4,
-              "Title": "PendaftaranController.cs",
-              "DocumentMoniker": "C:\\AsistenDosen\\LoginApp\\Controllers\\PendaftaranController.cs",
-              "RelativeDocumentMoniker": "LoginApp\\Controllers\\PendaftaranController.cs",
-              "ToolTip": "C:\\AsistenDosen\\LoginApp\\Controllers\\PendaftaranController.cs",
-              "RelativeToolTip": "LoginApp\\Controllers\\PendaftaranController.cs",
-              "ViewState": "AgIAAAgBAAAAAAAAAAAuwI0AAAAIAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-07T17:43:55.922Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 14,
-              "Title": "LoginPageViewModel.cs",
-              "DocumentMoniker": "C:\\AsistenDosen\\AsistenDosen.MAUI\\ViewModels\\LoginPageViewModel.cs",
-              "RelativeDocumentMoniker": "AsistenDosen.MAUI\\ViewModels\\LoginPageViewModel.cs",
-              "ToolTip": "C:\\AsistenDosen\\AsistenDosen.MAUI\\ViewModels\\LoginPageViewModel.cs",
-              "RelativeToolTip": "AsistenDosen.MAUI\\ViewModels\\LoginPageViewModel.cs",
-              "ViewState": "AgIAAA8AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-07T17:38:24.675Z"
+              "Title": "HomePageAkademik.xaml",
+              "DocumentMoniker": "C:\\AsistenDosen\\AsistenDosen.MAUI\\ViewsAkademik\\HomePageAkademik.xaml",
+              "RelativeDocumentMoniker": "AsistenDosen.MAUI\\ViewsAkademik\\HomePageAkademik.xaml",
+              "ToolTip": "C:\\AsistenDosen\\AsistenDosen.MAUI\\ViewsAkademik\\HomePageAkademik.xaml",
+              "RelativeToolTip": "AsistenDosen.MAUI\\ViewsAkademik\\HomePageAkademik.xaml",
+              "ViewState": "AgIAABgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-11-30T02:37:33.119Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 12,
-              "Title": "Rekapitulasi.xaml.cs",
-              "DocumentMoniker": "C:\\AsistenDosen\\AsistenDosen.MAUI\\ViewsAsistenDosen\\Rekapitulasi.xaml.cs",
-              "RelativeDocumentMoniker": "AsistenDosen.MAUI\\ViewsAsistenDosen\\Rekapitulasi.xaml.cs",
-              "ToolTip": "C:\\AsistenDosen\\AsistenDosen.MAUI\\ViewsAsistenDosen\\Rekapitulasi.xaml.cs",
-              "RelativeToolTip": "AsistenDosen.MAUI\\ViewsAsistenDosen\\Rekapitulasi.xaml.cs",
-              "ViewState": "AgIAADkAAAAAAAAAAAAtwEMAAABGAAAAAAAAAA==",
+              "Title": "AppShellAkademik.xaml.cs",
+              "DocumentMoniker": "C:\\AsistenDosen\\AsistenDosen.MAUI\\AppShellAkademik.xaml.cs",
+              "RelativeDocumentMoniker": "AsistenDosen.MAUI\\AppShellAkademik.xaml.cs",
+              "ToolTip": "C:\\AsistenDosen\\AsistenDosen.MAUI\\AppShellAkademik.xaml.cs",
+              "RelativeToolTip": "AsistenDosen.MAUI\\AppShellAkademik.xaml.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-07T17:22:53.983Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 16,
-              "Title": "HomePageKaprodi.xaml",
-              "DocumentMoniker": "C:\\AsistenDosen\\AsistenDosen.MAUI\\ViewsKaprodi\\HomePageKaprodi.xaml",
-              "RelativeDocumentMoniker": "AsistenDosen.MAUI\\ViewsKaprodi\\HomePageKaprodi.xaml",
-              "ToolTip": "C:\\AsistenDosen\\AsistenDosen.MAUI\\ViewsKaprodi\\HomePageKaprodi.xaml",
-              "RelativeToolTip": "AsistenDosen.MAUI\\ViewsKaprodi\\HomePageKaprodi.xaml",
-              "ViewState": "AgIAACUAAAAAAAAAAAD4v1AAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2025-11-07T10:11:13.805Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 15,
-              "Title": "HomePageKaprodi.xaml.cs",
-              "DocumentMoniker": "C:\\AsistenDosen\\AsistenDosen.MAUI\\ViewsKaprodi\\HomePageKaprodi.xaml.cs",
-              "RelativeDocumentMoniker": "AsistenDosen.MAUI\\ViewsKaprodi\\HomePageKaprodi.xaml.cs",
-              "ToolTip": "C:\\AsistenDosen\\AsistenDosen.MAUI\\ViewsKaprodi\\HomePageKaprodi.xaml.cs",
-              "RelativeToolTip": "AsistenDosen.MAUI\\ViewsKaprodi\\HomePageKaprodi.xaml.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAAmAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-07T10:11:22.242Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 13,
-              "Title": "RekapAsisten.xaml.cs",
-              "DocumentMoniker": "C:\\AsistenDosen\\AsistenDosen.MAUI\\ViewsKoordinator\\RekapAsisten.xaml.cs",
-              "RelativeDocumentMoniker": "AsistenDosen.MAUI\\ViewsKoordinator\\RekapAsisten.xaml.cs",
-              "ToolTip": "C:\\AsistenDosen\\AsistenDosen.MAUI\\ViewsKoordinator\\RekapAsisten.xaml.cs",
-              "RelativeToolTip": "AsistenDosen.MAUI\\ViewsKoordinator\\RekapAsisten.xaml.cs",
-              "ViewState": "AgIAAAkAAAAAAAAAAAAAAAoAAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-07T10:00:57.956Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 17,
-              "Title": "PresensiAsisten.xaml.cs",
-              "DocumentMoniker": "C:\\AsistenDosen\\AsistenDosen.MAUI\\ViewsKoordinator\\PresensiAsisten.xaml.cs",
-              "RelativeDocumentMoniker": "AsistenDosen.MAUI\\ViewsKoordinator\\PresensiAsisten.xaml.cs",
-              "ToolTip": "C:\\AsistenDosen\\AsistenDosen.MAUI\\ViewsKoordinator\\PresensiAsisten.xaml.cs",
-              "RelativeToolTip": "AsistenDosen.MAUI\\ViewsKoordinator\\PresensiAsisten.xaml.cs",
-              "ViewState": "AgIAAN8AAAAAAAAAAAA1wPcAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-07T10:00:56.573Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 18,
-              "Title": "RekapAsisten.xaml",
-              "DocumentMoniker": "C:\\AsistenDosen\\AsistenDosen.MAUI\\ViewsKoordinator\\RekapAsisten.xaml",
-              "RelativeDocumentMoniker": "AsistenDosen.MAUI\\ViewsKoordinator\\RekapAsisten.xaml",
-              "ToolTip": "C:\\AsistenDosen\\AsistenDosen.MAUI\\ViewsKoordinator\\RekapAsisten.xaml",
-              "RelativeToolTip": "AsistenDosen.MAUI\\ViewsKoordinator\\RekapAsisten.xaml",
-              "ViewState": "AgIAABIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2025-11-07T10:00:54.334Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 19,
-              "Title": "PresensiAsisten.xaml",
-              "DocumentMoniker": "C:\\AsistenDosen\\AsistenDosen.MAUI\\ViewsKoordinator\\PresensiAsisten.xaml",
-              "RelativeDocumentMoniker": "AsistenDosen.MAUI\\ViewsKoordinator\\PresensiAsisten.xaml",
-              "ToolTip": "C:\\AsistenDosen\\AsistenDosen.MAUI\\ViewsKoordinator\\PresensiAsisten.xaml",
-              "RelativeToolTip": "AsistenDosen.MAUI\\ViewsKoordinator\\PresensiAsisten.xaml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2025-11-07T10:00:51.664Z"
+              "WhenOpened": "2025-11-30T02:35:40.03Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 11,
-              "Title": "AsistenDosen.cs",
-              "DocumentMoniker": "C:\\AsistenDosen\\LoginApp\\Models\\AsistenDosen.cs",
-              "RelativeDocumentMoniker": "LoginApp\\Models\\AsistenDosen.cs",
-              "ToolTip": "C:\\AsistenDosen\\LoginApp\\Models\\AsistenDosen.cs",
-              "RelativeToolTip": "LoginApp\\Models\\AsistenDosen.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-07T07:46:51.478Z"
+              "Title": "AppShellAkademik.xaml",
+              "DocumentMoniker": "C:\\AsistenDosen\\AsistenDosen.MAUI\\AppShellAkademik.xaml",
+              "RelativeDocumentMoniker": "AsistenDosen.MAUI\\AppShellAkademik.xaml",
+              "ToolTip": "C:\\AsistenDosen\\AsistenDosen.MAUI\\AppShellAkademik.xaml",
+              "RelativeToolTip": "AsistenDosen.MAUI\\AppShellAkademik.xaml",
+              "ViewState": "AgIAAI0AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-11-30T02:35:36.274Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 21,
-              "Title": "User.cs",
-              "DocumentMoniker": "C:\\AsistenDosen\\LoginApp\\Models\\User.cs",
-              "RelativeDocumentMoniker": "LoginApp\\Models\\User.cs",
-              "ToolTip": "C:\\AsistenDosen\\LoginApp\\Models\\User.cs",
-              "RelativeToolTip": "LoginApp\\Models\\User.cs",
-              "ViewState": "AgIAABgAAAAAAAAAAAA9wCgAAAAoAAAAAAAAAA==",
+              "DocumentIndex": 1,
+              "Title": "LoginPage.xaml.cs",
+              "DocumentMoniker": "C:\\AsistenDosen\\AsistenDosen.MAUI\\LoginPage.xaml.cs",
+              "RelativeDocumentMoniker": "AsistenDosen.MAUI\\LoginPage.xaml.cs",
+              "ToolTip": "C:\\AsistenDosen\\AsistenDosen.MAUI\\LoginPage.xaml.cs",
+              "RelativeToolTip": "AsistenDosen.MAUI\\LoginPage.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAvAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-07T04:57:42.95Z"
+              "WhenOpened": "2025-11-30T02:33:58.243Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
-              "Title": "JadwalController.cs",
-              "DocumentMoniker": "C:\\AsistenDosen\\LoginApp\\Controllers\\JadwalController.cs",
-              "RelativeDocumentMoniker": "LoginApp\\Controllers\\JadwalController.cs",
-              "ToolTip": "C:\\AsistenDosen\\LoginApp\\Controllers\\JadwalController.cs",
-              "RelativeToolTip": "LoginApp\\Controllers\\JadwalController.cs",
-              "ViewState": "AgIAABAAAAAAAAAAAAAgwGIBAAAJAAAAAAAAAA==",
+              "DocumentIndex": 14,
+              "Title": "RegisterMahasiswa.xaml.cs",
+              "DocumentMoniker": "C:\\AsistenDosen\\AsistenDosen.MAUI\\RegisterMahasiswa.xaml.cs",
+              "RelativeDocumentMoniker": "AsistenDosen.MAUI\\RegisterMahasiswa.xaml.cs",
+              "ToolTip": "C:\\AsistenDosen\\AsistenDosen.MAUI\\RegisterMahasiswa.xaml.cs",
+              "RelativeToolTip": "AsistenDosen.MAUI\\RegisterMahasiswa.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAFAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-07T03:16:10.467Z"
+              "WhenOpened": "2025-11-30T02:33:55.083Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "RegisterMahasiswa.xaml",
+              "DocumentMoniker": "C:\\AsistenDosen\\AsistenDosen.MAUI\\RegisterMahasiswa.xaml",
+              "RelativeDocumentMoniker": "AsistenDosen.MAUI\\RegisterMahasiswa.xaml",
+              "ToolTip": "C:\\AsistenDosen\\AsistenDosen.MAUI\\RegisterMahasiswa.xaml",
+              "RelativeToolTip": "AsistenDosen.MAUI\\RegisterMahasiswa.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAIsAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-11-30T02:33:25.35Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 2,
-              "Title": "AsistenDosenController.cs",
-              "DocumentMoniker": "C:\\AsistenDosen\\LoginApp\\Controllers\\AsistenDosenController.cs",
-              "RelativeDocumentMoniker": "LoginApp\\Controllers\\AsistenDosenController.cs",
-              "ToolTip": "C:\\AsistenDosen\\LoginApp\\Controllers\\AsistenDosenController.cs",
-              "RelativeToolTip": "LoginApp\\Controllers\\AsistenDosenController.cs",
-              "ViewState": "AgIAABAAAAAAAAAAAAAIwEkAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-01T13:38:18.29Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 20,
-              "Title": "DataMasterController.cs",
-              "DocumentMoniker": "C:\\AsistenDosen\\LoginApp\\Controllers\\DataMasterController.cs",
-              "RelativeDocumentMoniker": "LoginApp\\Controllers\\DataMasterController.cs",
-              "ToolTip": "C:\\AsistenDosen\\LoginApp\\Controllers\\DataMasterController.cs",
-              "RelativeToolTip": "LoginApp\\Controllers\\DataMasterController.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEoCAAAnAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-01T12:30:11.091Z"
+              "Title": "LoginPage.xaml",
+              "DocumentMoniker": "C:\\AsistenDosen\\AsistenDosen.MAUI\\LoginPage.xaml",
+              "RelativeDocumentMoniker": "AsistenDosen.MAUI\\LoginPage.xaml",
+              "ToolTip": "C:\\AsistenDosen\\AsistenDosen.MAUI\\LoginPage.xaml",
+              "RelativeToolTip": "AsistenDosen.MAUI\\LoginPage.xaml",
+              "ViewState": "AgIAADkAAAAAAAAAAAAAAAUAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-11-30T02:32:20.646Z"
             }
           ]
         }

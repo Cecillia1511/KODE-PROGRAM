@@ -14,6 +14,8 @@ namespace AsistenDosen.MAUI.ViewsAkademik
         public ObservableCollection<DosenMaster> DosenData { get; set; } = new();
         private string selectedOldNIP = null; // buat nyimpen NIP lama waktu edit
 
+        private List<DosenMaster> _allDosen = new();
+
         public Dosen()
         {
             InitializeComponent();
@@ -36,14 +38,20 @@ namespace AsistenDosen.MAUI.ViewsAkademik
                 }
 
                 DosenData.Clear();
+                _allDosen.Clear();
+
                 foreach (var item in response.Data)
+                {
                     DosenData.Add(item);
+                    _allDosen.Add(item); // simpan untuk search
+                }
             }
             catch (Exception ex)
             {
                 await DisplayAlert("Error", $"Gagal memuat data: {ex.Message}", "OK");
             }
         }
+
 
         // ==============================
         // SIMPAN DATA BARU
@@ -157,6 +165,31 @@ namespace AsistenDosen.MAUI.ViewsAkademik
                     await DisplayAlert("Error", $"Terjadi kesalahan: {ex.Message}", "OK");
                 }
             }
+        }
+
+
+        private void OnSearchTextChanged(object sender, TextChangedEventArgs e)
+        {
+            string keyword = e.NewTextValue?.ToLower() ?? "";
+
+            // Jika kosong → kembali semua data
+            if (string.IsNullOrWhiteSpace(keyword))
+            {
+                DosenData.Clear();
+                foreach (var item in _allDosen)
+                    DosenData.Add(item);
+                return;
+            }
+
+            // Filter berdasarkan NIP atau Nama Dosen
+            var filtered = _allDosen.Where(d =>
+                (!string.IsNullOrEmpty(d.NIP) && d.NIP.ToLower().Contains(keyword)) ||
+                (!string.IsNullOrEmpty(d.NamaDosen) && d.NamaDosen.ToLower().Contains(keyword))
+            );
+
+            DosenData.Clear();
+            foreach (var item in filtered)
+                DosenData.Add(item);
         }
 
 

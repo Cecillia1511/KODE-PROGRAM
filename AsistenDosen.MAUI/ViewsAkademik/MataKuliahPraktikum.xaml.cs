@@ -16,6 +16,8 @@ namespace AsistenDosen.MAUI.ViewsAkademik
         public ObservableCollection<MataKuliahModel> MKData { get; set; } = new();
         private string selectedOldKode = null;
 
+        private List<MataKuliahModel> _allMK = new();
+
         public MataKuliahPraktikum()
         {
             InitializeComponent();
@@ -30,11 +32,15 @@ namespace AsistenDosen.MAUI.ViewsAkademik
             {
                 var response = await _httpClient.GetFromJsonAsync<ApiResponse>(BaseUrl);
                 MKData.Clear();
+                _allMK.Clear();
 
                 if (response?.Data != null)
                 {
                     foreach (var item in response.Data)
+                    {
                         MKData.Add(item);
+                        _allMK.Add(item);
+                    }
                 }
             }
             catch (Exception ex)
@@ -199,6 +205,32 @@ namespace AsistenDosen.MAUI.ViewsAkademik
                         "OK");
                 }
             }
+        }
+
+
+        private void OnSearchTextChanged(object sender, TextChangedEventArgs e)
+        {
+            string keyword = e.NewTextValue?.ToLower() ?? "";
+
+            // Jika kosong → kembalikan semua data
+            if (string.IsNullOrWhiteSpace(keyword))
+            {
+                MKData.Clear();
+                foreach (var item in _allMK)
+                    MKData.Add(item);
+                return;
+            }
+
+            // Filter Kode MK dan Nama MK
+            var filtered = _allMK.Where(mk =>
+                (mk.Kode_MK != null && mk.Kode_MK.ToLower().Contains(keyword)) ||
+                (mk.NamaMK != null && mk.NamaMK.ToLower().Contains(keyword))
+            );
+
+            // Update list tampil
+            MKData.Clear();
+            foreach (var item in filtered)
+                MKData.Add(item);
         }
 
 
